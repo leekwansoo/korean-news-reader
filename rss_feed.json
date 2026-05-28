@@ -1,0 +1,116 @@
+{
+    "economics": {
+        "label": "📈 경제 (Economics)",
+        "color": "green",
+        "feeds": [
+            {
+                "name": "연합뉴스 경제",
+                "url": "https://www.yna.co.kr/rss/economy.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "한국경제",
+                "url": "https://www.hankyung.com/feed/economy",
+                "lang": "ko"
+            },
+            {
+                "name": "동아닷컴 경제",
+                "url": "https://rss.donga.com/economy.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "매일경제 (영문)",
+                "url": "https://pulse.mk.co.kr/news/economy/rss",
+                "lang": "en"
+            },
+            {
+                "name": "Korea Economic Daily (영문)",
+                "url": "https://www.kedglobal.com/rss/allArticle.xml",
+                "lang": "en"
+            }
+        ]
+    },
+    "tech": {
+        "label": "💻 기술/IT (Technology)",
+        "color": "cyan",
+        "feeds": [
+            {
+                "name": "연합뉴스 IT",
+                "url": "https://www.yna.co.kr/rss/it.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "전자신문 IT",
+                "url": "https://www.etnews.com/rss/section_rss.php?id1=03",
+                "lang": "ko"
+            },
+            {
+                "name": "전자신문 SW",
+                "url": "https://www.etnews.com/rss/section_rss.php?id1=04",
+                "lang": "ko"
+            },
+            {
+                "name": "긱뉴스 (개발자 커뮤니티)",
+                "url": "https://news.hada.io/rss/news",
+                "lang": "ko"
+            },
+            {
+                "name": "Korea Times Tech (영문)",
+                "url": "https://www.koreatimes.co.kr/www/rss/tech.xml",
+                "lang": "en"
+            }
+        ]
+    },
+    "history": {
+        "label": "🏛️ 역사/문화 (History & Culture)",
+        "color": "yellow",
+        "feeds": [
+            {
+                "name": "연합뉴스 문화",
+                "url": "https://www.yna.co.kr/rss/culture.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "동아닷컴 문화",
+                "url": "https://rss.donga.com/culture.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "경향신문 전체",
+                "url": "https://www.khan.co.kr/rss/rssdata/total_news.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "Korea JoongAng Daily (영문)",
+                "url": "https://koreajoongangdaily.joins.com/rss/feeds.xml",
+                "lang": "en"
+            }
+        ]
+    },
+    "book_review": {
+        "label": "📚 도서 리뷰 (Book Review)",
+        "color": "purple",
+        "feeds": [
+            {
+                "name": "동아일보 도서",
+                "url": "https://rss.donga.com/book.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "조선닷컴 북스",
+                "url": "https://books.chosun.com/site/data/rss/rss.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "조선닷컴 리뷰",
+                "url": "https://review.chosun.com/site/data/rss/rss.xml",
+                "lang": "ko"
+            },
+            {
+                "name": "한국경제서평 (영문)",
+                "url": "https://www.koreatimes.co.kr/www/rss/books.xml",
+                "lang": "en"
+            }
+        ]
+    }
+}

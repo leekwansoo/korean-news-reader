@@ -1,0 +1,16 @@
+langchain
+langgraph>=1.2.2,<2.0.0
+langchain-core
+langchain-community
+langchain-classic
+langchain-anthropic
+langchain-openai
+langchain-ollama
+langchain-huggingface
+streamlit>=1.45.0,<2.0.0
+feedparser
+rich 
+python-dotenv
+torch
+torchvision
+transformers
